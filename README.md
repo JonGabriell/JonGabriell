@@ -7,7 +7,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/SEU-LINKEDIN" target="_blank">
+<a href="https://www.linkedin.com/in/joao-gabriel-santana-ramos-475b58382" target="_blank">
   <img src="https://img.shields.io/badge/LINKEDIN-1e1333?style=for-the-badge&logo=linkedin&logoColor=c084fc" alt="LinkedIn" />
 </a>
 &nbsp;
