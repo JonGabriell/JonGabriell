@@ -1,1 +1,62 @@
+<svg fill="none" viewBox="0 0 860 350" width="860" height="350" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9333ea" />
+      <stop offset="50%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#6b21a8" />
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#130f1d" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+  </defs>
 
+  <rect x="2" y="2" width="856" height="346" rx="14" fill="url(#bgGrad)" stroke="url(#borderGlow)" stroke-width="2" />
+
+  <path d="M 3 14 Q 3 3 14 3 L 846 3 Q 857 3 857 14 L 857 38 L 3 38 Z" fill="#181226" />
+  <line x1="2" y1="38" x2="858" y2="38" stroke="#3b0764" stroke-width="1" />
+  <circle cx="24" cy="20" r="6" fill="#a855f7" />
+  <circle cx="44" cy="20" r="6" fill="#7e22ce" />
+  <circle cx="64" cy="20" r="6" fill="#3b0764" />
+  <text x="430" y="25" text-anchor="middle" font-family="monospace" font-size="12" fill="#c084fc">joaogabriel@github: ~/workspace — zsh</text>
+
+  <text x="32" y="76" font-family="sans-serif" font-weight="bold" font-size="26" fill="#ffffff">João Gabriel</text>
+  <text x="32" y="98" font-family="monospace" font-weight="bold" font-size="13" fill="#c084fc">JUNIOR SOFTWARE DEVELOPER  •  C# / .NET &amp; FULL-STACK WEB</text>
+
+  <rect x="612" y="56" width="218" height="32" rx="16" fill="#1e1333" stroke="#9333ea" stroke-width="1.2" />
+  <circle cx="630" cy="72" r="5" fill="#c084fc" />
+  <text x="644" y="76" font-family="monospace" font-weight="bold" font-size="11" fill="#e9d5ff">OPEN TO REMOTE / FINTECH</text>
+
+  <rect x="30" y="120" width="392" height="162" rx="10" fill="#0d0b14" stroke="#3b0764" stroke-width="1.2" />
+  <text x="48" y="146" font-family="monospace" font-weight="bold" font-size="11" fill="#a855f7">// EXPERIENCE &amp; EDUCATION</text>
+
+  <text x="48" y="174" font-family="monospace" font-size="12" fill="#a1a1aa">Current:</text>
+  <text x="126" y="174" font-family="sans-serif" font-size="13" fill="#f4f4f5">IT Dev Intern @ SEDUC/SEED (1+ yr)</text>
+
+  <text x="48" y="200" font-family="monospace" font-size="12" fill="#a1a1aa">Degree:</text>
+  <text x="126" y="200" font-family="sans-serif" font-size="13" fill="#f4f4f5">Systems Analysis &amp; Dev @ UNIT</text>
+
+  <text x="48" y="226" font-family="monospace" font-size="12" fill="#a1a1aa">Base:</text>
+  <text x="126" y="226" font-family="sans-serif" font-size="13" fill="#f4f4f5">Aracaju-SE, Brazil (Open to Relocate)</text>
+
+  <text x="48" y="252" font-family="monospace" font-size="12" fill="#a1a1aa">Target:</text>
+  <text x="126" y="252" font-family="sans-serif" font-size="13" fill="#c084fc">Junior Developer • Global &amp; FinTech</text>
+
+  <rect x="438" y="120" width="392" height="162" rx="10" fill="#0d0b14" stroke="#3b0764" stroke-width="1.2" />
+  <text x="456" y="146" font-family="monospace" font-weight="bold" font-size="11" fill="#a855f7">// ARCHITECTURE &amp; WORKFLOW</text>
+
+  <text x="456" y="174" font-family="monospace" font-size="12" fill="#a1a1aa">Core:</text>
+  <text x="530" y="174" font-family="sans-serif" font-size="13" fill="#f4f4f5">REST APIs, Clean Architecture, MVC</text>
+
+  <text x="456" y="200" font-family="monospace" font-size="12" fill="#a1a1aa">Data:</text>
+  <text x="530" y="200" font-family="sans-serif" font-size="13" fill="#f4f4f5">Relational Modeling &amp; EF Core</text>
+
+  <text x="456" y="226" font-family="monospace" font-size="12" fill="#a1a1aa">Deploy:</text>
+  <text x="530" y="226" font-family="sans-serif" font-size="13" fill="#f4f4f5">Staging (Homolog) &amp; Production CI/CD</text>
+
+  <text x="456" y="252" font-family="monospace" font-size="12" fill="#a1a1aa">Focus:</text>
+  <text x="530" y="252" font-family="sans-serif" font-size="13" fill="#c084fc">Scalable Back-end &amp; Modular UI</text>
+
+  <rect x="30" y="298" width="800" height="34" rx="8" fill="#160f24" stroke="#4c1d95" stroke-width="1" />
+  <text x="48" y="319" font-family="monospace" font-size="12" fill="#c084fc">❯ currently building: C# (.NET 8) Financial API with Staging &amp; Prod Pipelines 🚀</text>
+</svg>
